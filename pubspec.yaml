@@ -23,3 +23,6 @@ flutter:
         pluginClass: PDFViewFlutterPlugin
       ios:
         pluginClass: FLTPDFViewFlutterPlugin
+
+
+##APP_RELEASE_VERSION_4.0.2+199 - iOS
